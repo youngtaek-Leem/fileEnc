@@ -1,0 +1,11 @@
+# Local secrets and generated/test payloads
+*.key
+*.wav
+*.docx
+*.zip
+
+# Python and macOS local files
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
